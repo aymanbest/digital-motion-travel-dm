@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <!-- Digital Motion demonstration website -->
+    <meta name="robots" content="noindex, nofollow" data-dm-demo>
+    <script src="dm/dm-config.js?v=e681c21d7a"></script>
+    <script src="dm/dm-demo.js?v=e681c21d7a"></script>
+    <link rel="icon" href="dm/favicon.ico" sizes="48x48" data-dm-demo>
+    <link rel="icon" href="dm/icon.png" sizes="192x192" type="image/png" data-dm-demo>
+    <link rel="apple-touch-icon" href="dm/apple-icon.png" sizes="180x180" data-dm-demo>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ksar Voyages — démo agence de voyage · Demo by Digital Motion</title>
+<meta name="claude:search" content="Demo travel agency website for a fictional Moroccan agency called Ksar Voyages. A booking engine with flights, hotels and packages tabs, deals carousel, destinations with prices, Umrah packages, Morocco tours, reasons to book and branch list, like a national travel agency site. Orange and deep teal colours, French copy, prices in dirhams.">
+<style>
+@font-face{font-family:"Lexend";src:url(fonts/lexend-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+</style>
+<style>
+:root{color-scheme:light;--p:#ea580c;--p2:#c2410c;--d:#134e4a;--ink:#1b2422;--mut:#5f6c69;--line:#e4e9e8;--bg:#fff;--soft:#f5f7f6}
+*{box-sizing:border-box;min-width:0}
+:root[data-theme]{color-scheme:light}
+button{-webkit-appearance:none;appearance:none;color:inherit;background-color:transparent}
+input,select,textarea{color:inherit;-webkit-text-fill-color:currentColor}
+a:has(>div),a:has(>img),a:has(>h3){display:block}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Lexend,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}
+.w{max-width:1240px;margin:0 auto;padding:0 16px}
+h1,h2,h3{margin:0;line-height:1.1}
+button,input,select{font:inherit;font-size:16px}
+.btn{background:var(--p);color:#fff;border:0;border-radius:10px;padding:12px 20px;font-weight:600;cursor:pointer;display:inline-block}
+.dm{background:#111;color:#fff;font-size:13px;text-align:center;padding:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="dm">Site de démonstration · agence fictive · réalisé par Digital Motion</div>
+
+<style>
+.tb{background:var(--d);color:#cfe6e2;font-size:13px}.tb .w{display:flex;justify-content:space-between;gap:12px;padding-block:7px;flex-wrap:wrap}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:9}
+header .w{display:flex;align-items:center;gap:22px;padding-block:13px}
+.logo{font:700 26px Lexend;color:var(--d);margin-right:auto}.logo b{color:var(--p)}
+header nav{display:flex;gap:18px;font-weight:500;font-size:15px}
+@media(max-width:900px){header nav{display:none}}
+.hero{position:relative;min-height:560px;display:flex;align-items:center;color:#fff;padding-block:40px}
+.hero>img{position:absolute;inset:0}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(19,78,74,.55),rgba(19,78,74,.2));z-index:1}
+.hero .w{position:relative;z-index:2;width:100%}
+.hero h1{font-size:clamp(32px,4.8vw,56px);max-width:700px}
+.hero p{font-size:18px;max-width:560px;opacity:.95}
+.eng{background:#fff;color:var(--ink);border-radius:16px;padding:18px;margin-top:24px;max-width:1000px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.et{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}
+.et button{border:0;background:var(--soft);padding:9px 16px;border-radius:999px;cursor:pointer;font-weight:500}
+.et button.on{background:var(--d);color:#fff}
+.ef{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto;gap:8px}
+.ef label{display:grid;font-size:12px;color:var(--mut);border:1px solid var(--line);border-radius:10px;padding:6px 10px}
+.ef input,.ef select{border:0;padding:2px 0;font-size:16px;background:transparent;color:var(--ink);width:100%}
+@media(max-width:860px){.ef{grid-template-columns:1fr 1fr}.ef .btn{grid-column:1/-1}}
+</style>
+<div class="tb"><div class="w"><span>Service client 7j/7 · 05 22 00 00 00</span><span>32 agences au Maroc · Agence agréée (exemple)</span></div></div>
+<header><div class="w"><a class="logo" href="#">ksar<b>voyages</b></a><nav><a href="#">Vols</a><a href="#">Hôtels</a><a href="#deals">Séjours</a><a href="#maroc">Circuits Maroc</a><a href="#omra">Omra</a><a href="#">Voyages de noces</a></nav><a class="btn" href="#">Mon espace</a></div></header>
+<section class="hero"><img src="img/oasis.jpg" alt="Palmeraie et kasbahs au coucher du soleil"><div class="w"><h1>Vos vacances au meilleur prix</h1><p>Vols, hôtels, circuits et Omra : des voyages organisés avec un conseiller dédié et le paiement en plusieurs fois.</p>
+<div class="eng"><div class="et" id="et"><button class="on" data-t="Séjours">Séjours</button><button data-t="Vols">Vols</button><button data-t="Hôtels">Hôtels</button><button data-t="Omra">Omra</button></div>
+<form class="ef" id="ef"><label>Départ de<select id="from"><option>Casablanca</option><option>Rabat</option><option>Marrakech</option><option>Tanger</option><option>Agadir</option></select></label><label>Destination<input id="to" placeholder="Istanbul, Dubaï, Sahara…"></label><label>Date de départ<input id="dd" type="date" value="2027-02-14"></label><label>Voyageurs<select id="px"><option>1 adulte</option><option selected>2 adultes</option><option>Famille (2+2)</option></select></label><button class="btn">Rechercher</button></form></div></div></section>
+
+<style>
+.sec{padding-block:56px}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+.sh h2{font-size:clamp(26px,3.2vw,36px)}
+.sh p{margin:6px 0 0;color:var(--mut)}
+.row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,1fr);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.deal{border:1px solid var(--line);border-radius:16px;overflow:hidden;scroll-snap-align:start;background:#fff;display:flex;flex-direction:column}
+.deal .im{aspect-ratio:4/3;position:relative}
+.deal .tag{position:absolute;top:12px;left:12px;background:var(--p);color:#fff;border-radius:999px;font-size:13px;padding:4px 11px;font-weight:600}
+.deal .b{padding:16px;display:grid;gap:6px;flex:1}
+.deal h3{font-size:19px}
+.deal .inc{color:var(--mut);font-size:14px}
+.deal .pr{display:flex;justify-content:space-between;align-items:end;margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}
+.deal .pr b{font-size:22px;color:var(--p2)}.deal .pr small{color:var(--mut);display:block;font-size:12px}
+.arr{display:flex;gap:8px}.arr button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:18px}
+</style>
+<section class="sec w" id="deals"><div class="sh"><div><h2>Promos du moment</h2><p>Vol + hôtel + transferts, prix par personne. Offres d'exemple.</p></div><div class="arr"><button id="pv" aria-label="Précédent">‹</button><button id="nx" aria-label="Suivant">›</button></div></div><div class="row" id="row"></div></section>
+
+<style>
+.maroc{background:var(--soft)}
+.mg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.mc{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:3/4;color:#fff}
+.mc::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(0,0,0,.88))}
+.mc div{position:absolute;left:16px;right:16px;bottom:14px;z-index:1}
+.mc h3{font-size:21px}.mc span{font-size:14px;opacity:.9}
+@media(max-width:860px){.mg{grid-template-columns:1fr 1fr}}
+.omra{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center}
+.omra .im{border-radius:16px;overflow:hidden;aspect-ratio:4/3}
+.pk{display:grid;gap:10px;margin-top:16px}
+.pk div{border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.pk b{color:var(--p2);font-size:19px}
+@media(max-width:860px){.omra{grid-template-columns:1fr}}
+.why{background:var(--d);color:#fff}
+.wg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.wg div{border-top:3px solid var(--p);padding-top:14px}
+.wg b{display:block;font-size:18px;margin-bottom:6px}
+.wg p{margin:0;color:#c9dfdb;font-size:15px}
+@media(max-width:860px){.wg{grid-template-columns:1fr 1fr}}
+footer{background:#0b2f2c;color:#a9c3be;padding-block:34px;font-size:14px}
+footer .c{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}footer h4{color:#fff;margin:0 0 8px}footer a{display:block;padding:3px 0}
+@media(max-width:700px){footer .c{grid-template-columns:1fr 1fr}}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--d);color:#fff;padding:12px 18px;border-radius:10px;opacity:0;transition:.3s;pointer-events:none;z-index:20}.toast.on{opacity:1}
+.row{scrollbar-width:none}.row::-webkit-scrollbar{display:none}</style>
+<section class="sec maroc" id="maroc"><div class="w"><div class="sh"><div><h2>Voyages organisés au Maroc</h2><p>Circuits privés avec chauffeur-guide, départs garantis.</p></div><a href="#" style="color:var(--p);font-weight:600">Tous les circuits ›</a></div><div class="mg" id="mg"></div></div></section>
+<section class="sec w omra" id="omra"><div class="im"><img src="img/room.jpg" alt="Chambre d'hôtel"></div><div><h2 style="font-size:clamp(26px,3.2vw,36px)">Omra 1448 : nos formules tout compris</h2><p style="color:var(--mut)">Visa, vols, hôtels proches du Haram, transferts et encadrement religieux. Contrat détaillé remis avant tout paiement.</p><div class="pk"><div><span><b style="color:var(--ink);font-size:16px">Formule Essentielle</b><br><small style="color:var(--mut)">15 jours · hôtel 3★ à 600 m</small></span><b>dès 24 900 DH</b></div><div><span><b style="color:var(--ink);font-size:16px">Formule Confort</b><br><small style="color:var(--mut)">15 jours · hôtel 4★ à 300 m</small></span><b>dès 31 500 DH</b></div><div><span><b style="color:var(--ink);font-size:16px">Ramadan</b><br><small style="color:var(--mut)">dernière décade · hôtel 5★</small></span><b>dès 46 000 DH</b></div></div><p style="font-size:13px;color:var(--mut)">Formules et prix d'exemple.</p></div></section>
+<section class="sec why"><div class="w"><h2 style="font-size:clamp(26px,3.2vw,36px);margin-bottom:24px">Pourquoi réserver avec nous</h2><div class="wg"><div><b>Conseiller dédié</b><p>Un interlocuteur du devis jusqu'au retour.</p></div><div><b>Paiement en 3 fois</b><p>Sans frais pour les séjours de plus de 5 000 DH.</p></div><div><b>Assistance 24h/24</b><p>Une ligne d'urgence pendant tout le voyage.</p></div><div><b>32 agences</b><p>Partout au Maroc, pour payer et récupérer vos documents.</p></div></div></div></section>
+<footer><div class="w c"><div><b style="color:#fff;font-size:22px">ksar voyages</b><p>Agence fictive créée pour une démonstration.</p></div><div><h4>Voyager</h4><a href="#">Séjours</a><a href="#">Circuits</a><a href="#">Omra</a></div><div><h4>Aide</h4><a href="#">Conditions de vente</a><a href="#">Assurance</a><a href="#">FAQ</a></div><div><h4>Agences</h4><a href="#">Casablanca</a><a href="#">Rabat</a><a href="#">Marrakech</a></div></div><p data-dm-copy style="clear:both;margin:28px auto 0;padding:16px 20px 0;max-width:1200px;font-size:13px;line-height:1.5;text-align:center;opacity:.8;border-top:1px solid rgba(127,127,127,.25)">© 2026 Digital Motion</p></footer>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const D=[["Istanbul","zellige","5 jours · hôtel 4★ · petit-déjeuner",6490,"-15 %"],["Bali","spa2","9 jours · villa avec piscine",17900,"Coup de cœur"],["Dubaï","hotel_night","6 jours · hôtel 5★ · visites",11400,"Promo"],["Maldives","hotel_pool","7 jours · demi-pension",24900,"Lune de miel"],["Désert de Merzouga","oasis","3 jours · bivouac · départ Marrakech",1990,"Maroc"]];
+$('row').innerHTML=D.map(d=>`<a class="deal" href="#"><div class="im"><img src="img/${d[1]}.jpg" alt=""><span class="tag">${d[4]}</span></div><div class="b"><h3>${d[0]}</h3><span class="inc">${d[2]}</span><div class="pr"><span><small>à partir de</small><b>${d[3].toLocaleString('fr-FR')} DH</b></span><span class="btn" style="padding:8px 14px">Voir</span></div></div></a>`).join('');
+const r=$('row');$('pv').onclick=()=>r.scrollBy({left:-300,behavior:'smooth'});$('nx').onclick=()=>r.scrollBy({left:300,behavior:'smooth'});
+const M=[["Les villes impériales","zellige","8 jours · dès 6 900 DH"],["Grand Sud & Sahara","oasis","5 jours · dès 3 400 DH"],["Marrakech & Atlas","hotel_pool","4 jours · dès 2 800 DH"],["Côte atlantique","villa","6 jours · dès 4 200 DH"]];
+$('mg').innerHTML=M.map(m=>`<a class="mc" href="#"><img src="img/${m[1]}.jpg" alt=""><div><h3>${m[0]}</h3><span>${m[2]}</span></div></a>`).join('');
+$('et').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;[...$('et').children].forEach(x=>x.classList.toggle('on',x===b));$('to').placeholder=b.dataset.t==='Omra'?'La Mecque, Médine':b.dataset.t==='Hôtels'?'Ville ou hôtel':'Istanbul, Dubaï, Sahara…'});
+const t=$('toast');$('ef').addEventListener('submit',e=>{e.preventDefault();t.textContent=`Recherche : ${$('from').value} → ${$('to').value||'toutes destinations'} · ${$('px').value} (démo)`;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2400)});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

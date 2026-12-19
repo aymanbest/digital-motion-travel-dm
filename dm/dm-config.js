@@ -1,0 +1,1 @@
+window.DM_DEMO={"id":"travel-dm","name":"Ksar Voyages","niche":{"en":"Travel agencies","fr":"Agences de voyage","ar":"وكالات الأسفار"},"whatsapp":"212644490110","home":"https://www.digital-motion.ma/{lang}/work/#demos"};
